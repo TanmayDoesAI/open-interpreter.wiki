@@ -5,8 +5,8 @@ This roadmap outlines our near-term and long-term priorities for advancing Open 
 ## Near-Term Roadmap
 
 - [ ] **Unified Model Configuration**
-  - [ ] Support configuring models via CLI, Python, and config file  
-  - [ ] Standardize on a single `--model` flag instead of separate local/fast modes
+  - [x] Support configuring models via CLI, Python, and config file  
+  - [x] Standardize on a single `--model` flag instead of separate local/fast modes
   - [ ] Enable any API or script to be used as a model
 
 - [ ] **CLI & Python Parity** 
